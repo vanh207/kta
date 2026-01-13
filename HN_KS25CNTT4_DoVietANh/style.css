@@ -1,0 +1,42 @@
+* {
+  font-family: cursive;
+  background-color: #fff7ed;
+}
+h1 {
+  background-color: #fde68a;
+  text-align: center;
+  color: rgb(120, 53, 15);
+}
+.header {
+  background-color: #fed7aa;
+  text-align: center;
+}
+a {
+  background-color: #fed7aa;
+  color: rgb(120, 53, 15);
+  text-decoration: none;
+}
+.imag {
+  margin: 20px auto;
+}
+h2 {
+  color: #78350f;
+}
+.gioithieu {
+  background-color: white;
+}
+.doingu {
+  background-color: white;
+}
+.uytin {
+  background-color: white;
+}
+footer {
+  background-color: #78350f;
+  text-align: center;
+  color: white;
+}
+.hoverr:hover {
+  background-color: #78350f;
+  color: yellow;
+}
